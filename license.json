@@ -303,6 +303,36 @@
                 }
             }
         },
+        "campo": {
+            "licenses": {
+                "Farm_bot": {
+                    "expiration_date": "2026-12-01",
+                    "chat_id_user_finish": "-4604876945"
+                },
+                "Universal": {
+                    "expiration_date": "2026-12-01",
+                    "chat_id_user_finish": "-4604876945"
+                },
+                "Hunt": {
+                    "expiration_date": "2026-12-28",
+                    "chat_id_user_finish": ""
+                },
+                "Rally_party": {
+                    "expiration_date": "2026-11-28",
+                    "chat_id_user_finish": "-4604876945"
+                },
+                "Shield": {
+                    "expiration_date": "2026-11-28"
+                },
+                "Trade": {
+                    "expiration_date": "2026-11-28",
+                    "chat_id_user_finish": "-4604876945"
+                },
+                "Diplo_bot": {
+                    "expiration_date": "2026-11-28"
+                }
+            }
+        },
         "SHOOLS": {
             "licenses": {
                 "Farm_bot": {
