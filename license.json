@@ -904,31 +904,31 @@
         "Nikola": {
             "licenses": {
                 "Farm_bot": {
-                    "expiration_date": "2026-10-13",
+                    "expiration_date": "2030-10-13",
                     "chat_id_user_finish": "-1002714061811"
                 },
                 "Rally_party": {
-                    "expiration_date": "2026-10-13",
+                    "expiration_date": "2030-10-13",
                     "chat_id_user_finish": ""
                 },
                 "Hunt": {
-                    "expiration_date": "2026-11-28",
+                    "expiration_date": "2030-11-28",
                     "chat_id_user_finish": ""
                 },
                 "Universal": {
-                    "expiration_date": "2026-11-01",
+                    "expiration_date": "2030-11-01",
                     "chat_id_user_finish": "-1002714061811"
                 },
                 "Filler": {
-                    "expiration_date": "2026-11-23",
+                    "expiration_date": "2030-11-23",
                     "chat_id_user_finish": "-1002714061811"
                 },
                 "SpeedUp": {
-                    "expiration_date": "2026-11-23",
+                    "expiration_date": "2030-11-23",
                     "chat_id_user_finish": ""
                 },
                 "Trade": {
-                    "expiration_date": "2026-11-23",
+                    "expiration_date": "2030-11-23",
                     "chat_id_user_finish": "-1002714061811"
                 }
             }
