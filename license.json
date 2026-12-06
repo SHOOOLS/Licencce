@@ -346,7 +346,7 @@
                     "chat_id_user_finish": "-4836306484"
                 },
                 "Citadel_Forge": {
-                    "expiration_date": "2008-12-31",
+                    "expiration_date": "2045-12-31",
                     "chat_id_user_finish": -4906702089
                 },
                 "Trade": {
@@ -781,6 +781,10 @@
                     "expiration_date": "2028-10-13",
                     "chat_id_user_finish": ""
                 },
+                "Citadel_Forge": {
+                    "expiration_date": "2045-12-31",
+                    "chat_id_user_finish": -4906702089
+                },
                 "Hunt": {
                     "expiration_date": "2028-11-28",
                     "chat_id_user_finish": ""
@@ -814,6 +818,10 @@
                 "Rally_party": {
                     "expiration_date": "2028-10-13",
                     "chat_id_user_finish": "-1002714061811"
+                },
+                "Citadel_Forge": {
+                    "expiration_date": "2045-12-31",
+                    "chat_id_user_finish": -4906702089
                 },
                 "Hunt": {
                     "expiration_date": "2028-11-28",
@@ -849,6 +857,10 @@
                     "expiration_date": "2028-10-13",
                     "chat_id_user_finish": "-1002714061811"
                 },
+                "Citadel_Forge": {
+                    "expiration_date": "2045-12-31",
+                    "chat_id_user_finish": -4906702089
+                },
                 "Hunt": {
                     "expiration_date": "2028-11-28",
                     "chat_id_user_finish": ""
@@ -882,6 +894,10 @@
                 "Rally_party": {
                     "expiration_date": "2028-10-13",
                     "chat_id_user_finish": "-1002714061811"
+                },
+                "Citadel_Forge": {
+                    "expiration_date": "2045-12-31",
+                    "chat_id_user_finish": -4906702089
                 },
                 "Hunt": {
                     "expiration_date": "2028-11-28",
