@@ -10,9 +10,9 @@
     "changelog": "Changes in Universal bot:\n- Guild rally alerts ignore targets on Fort / Citadel / Capital (OCR filter)\n- Discord rally alert cooldown increased from 30 seconds to 1 minute\n- Fast equip: handles the window closing itself after gear select(low fps bag)"  
   },
   "Hunt": {
-    "version": "1.73",
-    "download_url": "https://mega.nz/file/utkwGCYD#8mHYqnDsvYpznHyYtI-zRDNBBRA_PjFPj0RRmf1ENOs",
-    "changelog": "Changes in Hunt:\n- Added Sellect All button"
+    "version": "1.79",
+    "download_url": "https://mega.nz/file/Xh0i1Djb#AzVc_ZdWphEgT36wdLfCkWCKjleFJg18zKT_qzIF-RI",
+    "changelog": "Changes in Hunt \n- Faster hunting for level 1 and 2 monsters. The new mode is on by default. You can switch search modes under Hunt logic (lv1/lv2) in Advanced Setting.\n- The bot checks that gear changes before and after a hunt went through and retries if needed. It also checks that the brigade and clan backup are selected.\n- Improved teleporting, guild applications, and Guild Help. The bot checks that the castle reached its destination and verifies the guild before applying.\n- The bot can reopen the game if it crashes or returns to the emulator home screen.\n- Faster screen capture on supported MuMu setups.\n- Reducing the load on the system\n- Redesigned the hunt settings and added clearer messages when a setting needs to be corrected.\n- The hunt log now shows the average time to find and defeat a monster."
   },
   "Rally_party": {
     "version": "0.20.2",
