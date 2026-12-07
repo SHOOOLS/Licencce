@@ -933,6 +933,10 @@
                     "expiration_date": "2027-10-13",
                     "chat_id_user_finish": "-1002714061811"
                 },
+                "Citadel_Forge": {
+                    "expiration_date": "2045-12-31",
+                    "chat_id_user_finish": -4906702089
+                },
                 "Hunt": {
                     "expiration_date": "2027-11-28",
                     "chat_id_user_finish": ""
