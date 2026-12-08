@@ -1063,6 +1063,10 @@
                     "expiration_date": "2025-11-05",
                     "chat_id_user_finish": "-4521479218"
                 },
+                "Trade": {
+                    "expiration_date": "2047-04-28",
+                    "chat_id_user_finish": "-4677941857"
+                },
                 "Universal": {
                     "expiration_date": "2026-04-20",
                     "chat_id_user_finish": ""
