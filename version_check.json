@@ -5,9 +5,9 @@
     "changelog": "Changes in Farm bot:\n- Fix new update"
   },
   "Universal": {
-    "version": "0.88",
-    "download_url": "https://mega.nz/file/vwciBaaT#j3JFDatsTi90WBtEN-ktIEXSczFmOi3DP4Dv9dgQu4o",
-    "changelog": "Changes in Universal bot:\n- Guild rally alerts ignore targets on Fort / Citadel / Capital (OCR filter)\n- Discord rally alert cooldown increased from 30 seconds to 1 minute\n- Fast equip: handles the window closing itself after gear select(low fps bag)"  
+    "version": "0.90",
+    "download_url": "https://mega.nz/file/71UE3BiC#x_U3w5mi0ikiPeIrIDgkWpIQSoIgqJ3UKtQk6kj289c",
+    "changelog": "Changes in Universal bot:\n- Daily quest: new Hunt / Kill monsters quests (lvl 1 monsters, random teleport if none), new Hunt Gear setting\n- Added Spanish language\n- Emulator list: much faster scan, Select All button, LDPlayer 14 support \n- MuMu support \n- Hell event: waits until HH:06 instead of skipping the hour \n- Fix new update button"  
   },
   "Hunt": {
     "version": "1.79",
