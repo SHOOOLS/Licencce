@@ -15,9 +15,9 @@
     "changelog": "Changes in Hunt \n- Faster hunting for level 1 and 2 monsters. The new mode is on by default. You can switch search modes under Hunt logic (lv1/lv2) in Advanced Setting.\n- The bot checks that gear changes before and after a hunt went through and retries if needed. It also checks that the brigade and clan backup are selected.\n- Improved teleporting, guild applications, and Guild Help. The bot checks that the castle reached its destination and verifies the guild before applying.\n- The bot can reopen the game if it crashes or returns to the emulator home screen.\n- Faster screen capture on supported MuMu setups.\n- Reducing the load on the system\n- Redesigned the hunt settings and added clearer messages when a setting needs to be corrected.\n- The hunt log now shows the average time to find and defeat a monster."
   },
   "Rally_party": {
-    "version": "0.20.2",
-    "download_url": "https://mega.nz/file/bpsEgZLb#tI8ii_B_PBD0-wZL-T-2ySTyHiTaYiFGrj0HRixLb9k",
-    "changelog": "Changes in Rally_party:\n- Startup optimization \n- Added quest 161 (Hunting) \n- Added a system to restart the application in the event of errors"
+    "version": "0.20.3",
+    "download_url": "https://mega.nz/file/f99V2SjR#nxfuhKqJ_hrUnbDNJTdsFRJT6reaJb61K7HzUxXvCf0",
+    "changelog": "v0.20.3\nNew:\n- UI is now available in 4 languages: English, Russian, Italian, Spanish.\nChanges:\n- Added Mumu support \n- Hell event priority now shows readable names (Development / Training).\nFixes:\n- Settings are saved safely.\n- \"Remove Quest\" now removes exactly the selected line.\n- The selected preset no longer resets after saving or deleting a custom preset."
   },
   "Filler": {
     "version": "1.52",
