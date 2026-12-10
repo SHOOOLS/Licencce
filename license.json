@@ -387,13 +387,13 @@
             "licenses": {
                 "Farm_bot": {
                     "expiration_date": "2045-12-10",
-                    "chat_id_user_finish": "-4836306484",
+                    "chat_id_user_finish": "-5343268759",
                     "ls_chat_id_user_finish": "-4906702089",
                     "ls_user_nickname": "SHoOLS"
                 },
                 "Filler": {
                     "expiration_date": "2045-12-02",
-                    "chat_id_user_finish": "-4836306484"
+                    "chat_id_user_finish": "-5343268759"
                 },
                 "Citadel_Forge": {
                     "expiration_date": "2045-12-31",
@@ -401,19 +401,19 @@
                 },
                 "Trade": {
                     "expiration_date": "2045-12-02",
-                    "chat_id_user_finish": "-4836306484"
+                    "chat_id_user_finish": "-5343268759"
                 },
                 "Universal": {
                     "expiration_date": "2045-12-02",
-                    "chat_id_user_finish": "-4836306484"
+                    "chat_id_user_finish": "-5343268759"
                 },
                 "Hunt": {
                     "expiration_date": "2045-12-02",
-                    "chat_id_user_finish": "-4836306484"
+                    "chat_id_user_finish": "-5343268759"
                 },
                 "Rally_party": {
                     "expiration_date": "2045-12-02",
-                    "chat_id_user_finish": ""
+                    "chat_id_user_finish": "-5343268759"
                 },
                 "Shield": {
                     "expiration_date": "2045-12-02",
