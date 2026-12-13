@@ -1044,7 +1044,7 @@
         "Mircea Jan": {
             "licenses": {
                 "Farm_bot": {
-                    "expiration_date": "2026-08-28",
+                    "expiration_date": "2027-01-13",
                     "chat_id_user_finish": "-4677941857"
                 },
                 "Trade": {
@@ -1052,7 +1052,7 @@
                     "chat_id_user_finish": "-4677941857"
                 },
                 "Hunt": {
-                    "expiration_date": "2026-12-08",
+                    "expiration_date": "2027-01-13",
                     "chat_id_user_finish": ""
                 }
             }
