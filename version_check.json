@@ -7,7 +7,7 @@
   "Universal": {
     "version": "0.90",
     "download_url": "https://mega.nz/file/71UE3BiC#x_U3w5mi0ikiPeIrIDgkWpIQSoIgqJ3UKtQk6kj289c",
-    "changelog": "Changes in Universal bot:\n- Daily quest: new Hunt / Kill monsters quests (lvl 1 monsters, random teleport if none), new Hunt Gear setting\n- Added Spanish language\n- Emulator list: much faster scan, Select All button, LDPlayer 14 support \n- MuMu support \n- Hell event: waits until HH:06 instead of skipping the hour \n- Fix new update button"  
+    "changelog": "Changes in Universal bot:\n- Daily quest: new Hunt / Kill monsters quests (lvl 1 monsters, random teleport if none), new Hunt Gear setting\n- Added Spanish language\n- Emulator list: much faster scan, Select All button, LDPlayer 14 support \n- MuMu support \n- Hell event: waits until HH:06 instead of skipping the hour \n- Fix new update button"
   },
   "Hunt": {
     "version": "1.79",
@@ -15,9 +15,9 @@
     "changelog": "Changes in Hunt \n- Faster hunting for level 1 and 2 monsters. The new mode is on by default. You can switch search modes under Hunt logic (lv1/lv2) in Advanced Setting.\n- The bot checks that gear changes before and after a hunt went through and retries if needed. It also checks that the brigade and clan backup are selected.\n- Improved teleporting, guild applications, and Guild Help. The bot checks that the castle reached its destination and verifies the guild before applying.\n- The bot can reopen the game if it crashes or returns to the emulator home screen.\n- Faster screen capture on supported MuMu setups.\n- Reducing the load on the system\n- Redesigned the hunt settings and added clearer messages when a setting needs to be corrected.\n- The hunt log now shows the average time to find and defeat a monster."
   },
   "Rally_party": {
-    "version": "0.20.4",
-    "download_url": "https://mega.nz/file/KhcwUBSZ#Kv4X1uv1aEg35uaLJKYD6UGnRSppK_AOfEJjpcUS1BA",
-    "changelog": "v0.20.4\nNew:\n- Fix bug"
+    "version": "0.20.5",
+    "download_url": "https://mega.nz/file/b4cTGZoT#iYKt2hEICQFGzBfyarzFv__NZqZzSyQZvYeRk6SwGYg",
+    "changelog": "v0.20.5\nNew:\n- Added automatic completion of trade quests\n- Added 174 quests to increase power automatically\n- Fix some bugs"
   },
   "Filler": {
     "version": "1.52",
@@ -44,7 +44,6 @@
     "download_url": "https://mega.nz/file/ykNmSB4R#JX4Kp7Zm1-OU6qnF04hLmI7WgNFUpL-PWNFYoBXyYb8",
     "changelog": "Changes in Trade:\n- Added automatic kingdom size detection \n- Added trading from the bag. \n- Improved connection \n- Improved Tesseract and ADB error handling \n- Added equipment change if resources run out"
   }
-
 }
 
 
