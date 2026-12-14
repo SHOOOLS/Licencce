@@ -21,7 +21,7 @@
                 }
             }
         },
-         "Hunters": {
+        "Hunters": {
             "licenses": {
                 "Hunt": {
                     "expiration_date": "2027-12-06",
@@ -374,7 +374,7 @@
                     "chat_id_user_finish": ""
                 },
                 "Speeder": {
-                    "expiration_date": "2026-12-02",
+                    "expiration_date": "2027-12-14",
                     "chat_id_user_finish": ""
                 },
                 "Diplo_bot": {
