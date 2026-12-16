@@ -1160,37 +1160,37 @@
         "franc": {
             "licenses": {
                 "Farm_bot": {
-                    "expiration_date": "2026-12-25",
+                    "expiration_date": "2027-12-25",
                     "chat_id_user_finish": "-5247524760",
                     "ls_chat_id_user_finish": "-5247524760",
                     "ls_user_nickname": "Francisco pm"
                 },
                 "Filler": {
-                    "expiration_date": "2026-12-25",
+                    "expiration_date": "2027-12-25",
                     "chat_id_user_finish": "-5247524760"
                 },
                 "Hunt": {
-                    "expiration_date": "2026-12-25",
+                    "expiration_date": "2027-12-25",
                     "chat_id_user_finish": ""
                 },
                 "Rally_party": {
-                    "expiration_date": "2026-12-25",
+                    "expiration_date": "2027-12-25",
                     "chat_id_user_finish": "-5247524760"
                 },
                 "Trade": {
-                    "expiration_date": "2026-12-25",
+                    "expiration_date": "2027-12-25",
                     "chat_id_user_finish": "-5247524760"
                 },
                 "Universal": {
-                    "expiration_date": "2026-12-25",
+                    "expiration_date": "2027-12-25",
                     "chat_id_user_finish": "-5247524760"
                 },
                 "Diplo_bot": {
-                    "expiration_date": "2026-12-25",
+                    "expiration_date": "2027-12-25",
                     "chat_id_user_finish": ""
                 },
                 "SpeedUp": {
-                    "expiration_date": "2026-12-25",
+                    "expiration_date": "2027-12-25",
                     "chat_id_user_finish": ""
                 }
             }
