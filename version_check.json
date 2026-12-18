@@ -25,9 +25,9 @@
     "changelog": "Changes in Filler:\n- Language selector (EN / RU / IT / ES)\n- Smart speed boost for Fill mode: plans the cheapest combo of boosts to fit the rally timer \n- Timer and army % are now read by built-in glyph templates (faster and more accurate than OCR) \n- Fixed: marches button position after the game update"
   },
   "Citadel_Forge": {
-    "version": "0.4",
-    "changelog": "Changes in bot:\n- Added dragon harvesting.\n- Added restart to the last opened instance.\n- Fixed some bugs.",
-    "download_url": "https://mega.nz/file/Os9HxKQZ#bMq55Rq4YXE7vlXexfW6_nfQJKpdGCyEBiJR_eMaBHc"
+    "version": "0.5",
+    "changelog": "Changes in bot:\n- Added Manor lv25 checkbox",
+    "download_url": "https://mega.nz/file/uxkgSTLK#xk4cSxhe1Gqc2s7giZaxgamrhMhI57pTkeBSijWcnCo"
   },
   "Speeder": {
     "version": "0.1",
