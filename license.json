@@ -755,17 +755,17 @@
                 },
                 "Farm_bot": {
                     "expiration_date": "2027-10-13",
-                    "chat_id_user_finish": "-1002714061811",
+                    "chat_id_user_finish": "-5490893761",
                     "ls_chat_id_user_finish": "769877055",
                     "ls_user_nickname": "Fran pm"
                 },
                 "Filler": {
                     "expiration_date": "2027-10-20",
-                    "chat_id_user_finish": "-1002714061811"
+                    "chat_id_user_finish": "-5490893761"
                 },
                 "Universal": {
                     "expiration_date": "2027-10-20",
-                    "chat_id_user_finish": "-1002714061811"
+                    "chat_id_user_finish": "-5490893761"
                 },
                 "Hunt": {
                     "expiration_date": "2027-11-28",
@@ -777,7 +777,7 @@
                 },
                 "Trade": {
                     "expiration_date": "2027-11-23",
-                    "chat_id_user_finish": "-1002714061811"
+                    "chat_id_user_finish": "-5490893761"
                 }
             }
         },
