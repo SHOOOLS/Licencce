@@ -3,7 +3,8 @@
         "Murochka": {
             "licenses": {
                 "Farm_bot": {
-                    "expiration_date": "2025-08-08"
+                    "expiration_date": "2025-08-08",
+                    "Vip": false
                 },
                 "Universal": {
                     "expiration_date": "2025-08-08",
@@ -45,7 +46,8 @@
                 },
                 "Farm_bot": {
                     "expiration_date": "2026-10-13",
-                    "chat_id_user_finish": "-4836306484"
+                    "chat_id_user_finish": "-4836306484",
+                    "Vip": false
                 },
                 "Filler": {
                     "expiration_date": "2026-10-24",
@@ -72,7 +74,8 @@
         "Demon": {
             "licenses": {
                 "Farm_bot": {
-                    "expiration_date": "2025-03-08"
+                    "expiration_date": "2025-03-08",
+                    "Vip": false
                 },
                 "Universal": {
                     "expiration_date": "2026-01-08",
@@ -90,7 +93,8 @@
                     "expiration_date": "2026-05-26",
                     "chat_id_user_finish": "-4836306484",
                     "ls_chat_id_user_finish": "-4906702089",
-                    "ls_user_nickname": "Test SHoOLS"
+                    "ls_user_nickname": "Test SHoOLS",
+                    "Vip": false
                 },
                 "Universal": {
                     "expiration_date": "2026-01-08",
@@ -105,7 +109,8 @@
         "Friends": {
             "licenses": {
                 "Farm_bot": {
-                    "expiration_date": "2025-05-08"
+                    "expiration_date": "2025-05-08",
+                    "Vip": false
                 },
                 "Universal": {
                     "expiration_date": "2025-05-08"
@@ -127,7 +132,8 @@
         "Trial": {
             "licenses": {
                 "Farm_bot": {
-                    "expiration_date": "2025-05-08"
+                    "expiration_date": "2025-05-08",
+                    "Vip": false
                 },
                 "Universal": {
                     "expiration_date": "2025-05-08"
@@ -150,7 +156,8 @@
             "licenses": {
                 "Farm_bot": {
                     "expiration_date": "2025-12-08",
-                    "chat_id_user_finish": ""
+                    "chat_id_user_finish": "",
+                    "Vip": false
                 },
                 "Universal": {
                     "expiration_date": "2025-12-08",
@@ -189,7 +196,8 @@
         "Stefano": {
             "licenses": {
                 "Farm_bot": {
-                    "expiration_date": "2025-03-08"
+                    "expiration_date": "2025-03-08",
+                    "Vip": false
                 },
                 "Universal": {
                     "expiration_date": "2026-05-01",
@@ -210,7 +218,8 @@
                     "expiration_date": "2026-06-05",
                     "chat_id_user_finish": "5174759898",
                     "ls_chat_id_user_finish": "5174759898",
-                    "ls_user_nickname": "Feline pm"
+                    "ls_user_nickname": "Feline pm",
+                    "Vip": false
                 },
                 "Universal": {
                     "expiration_date": "2026-05-01",
@@ -229,7 +238,8 @@
             "licenses": {
                 "Farm_bot": {
                     "expiration_date": "2025-11-06",
-                    "chat_id_user_finish": ""
+                    "chat_id_user_finish": "",
+                    "Vip": false
                 },
                 "Universal": {
                     "expiration_date": "2025-11-06",
@@ -255,7 +265,8 @@
             "licenses": {
                 "Farm_bot": {
                     "expiration_date": "2028-11-03",
-                    "chat_id_user_finish": ""
+                    "chat_id_user_finish": "",
+                    "Vip": false
                 },
                 "Universal": {
                     "expiration_date": "2028-11-03",
@@ -277,7 +288,8 @@
             "licenses": {
                 "Farm_bot": {
                     "expiration_date": "2028-08-28",
-                    "chat_id_user_finish": "-4604876945"
+                    "chat_id_user_finish": "-4604876945",
+                    "Vip": false
                 },
                 "Universal": {
                     "expiration_date": "2028-08-28",
@@ -307,7 +319,8 @@
             "licenses": {
                 "Farm_bot": {
                     "expiration_date": "2026-12-01",
-                    "chat_id_user_finish": "-4604876945"
+                    "chat_id_user_finish": "-4604876945",
+                    "Vip": false
                 },
                 "Universal": {
                     "expiration_date": "2026-12-01",
@@ -339,7 +352,8 @@
                     "expiration_date": "2080-12-10",
                     "chat_id_user_finish": "-4836306484",
                     "ls_chat_id_user_finish": "-4906702089",
-                    "ls_user_nickname": "SHoOLS"
+                    "ls_user_nickname": "SHoOLS",
+                    "Vip": false
                 },
                 "Filler": {
                     "expiration_date": "2045-12-02",
@@ -389,7 +403,8 @@
                     "expiration_date": "2029-06-03",
                     "chat_id_user_finish": "-5343268759",
                     "ls_chat_id_user_finish": "-4906702089",
-                    "ls_user_nickname": "SHoOLS"
+                    "ls_user_nickname": "SHoOLS",
+                    "Vip": false
                 },
                 "Filler": {
                     "expiration_date": "2029-06-03",
@@ -459,7 +474,8 @@
                     "expiration_date": "2030-11-06",
                     "chat_id_user_finish": "-4604876945",
                     "ls_chat_id_user_finish": "743560864",
-                    "ls_user_nickname": "Filippo pm"
+                    "ls_user_nickname": "Filippo pm",
+                    "Vip": false
                 },
                 "Hunt": {
                     "expiration_date": "2030-11-06",
@@ -497,7 +513,8 @@
                     "expiration_date": "2028-11-06",
                     "chat_id_user_finish": "-5599395044",
                     "ls_chat_id_user_finish": "7846907292",
-                    "ls_user_nickname": ""
+                    "ls_user_nickname": "",
+                    "Vip": false
                 },
                 "Hunt": {
                     "expiration_date": "2028-11-06",
@@ -535,7 +552,8 @@
                     "expiration_date": "2027-07-27",
                     "chat_id_user_finish": "-4715748564",
                     "ls_chat_id_user_finish": "489817019",
-                    "ls_user_nickname": "TheBoss pm"
+                    "ls_user_nickname": "TheBoss pm",
+                    "Vip": false
                 },
                 "Hunt": {
                     "expiration_date": "2027-07-27",
@@ -570,7 +588,8 @@
         "Max": {
             "licenses": {
                 "Farm_bot": {
-                    "expiration_date": "2025-09-14"
+                    "expiration_date": "2025-09-14",
+                    "Vip": false
                 },
                 "Hunt": {
                     "expiration_date": "2025-12-29",
@@ -585,7 +604,8 @@
             "licenses": {
                 "Farm_bot": {
                     "expiration_date": "2025-12-22",
-                    "chat_id_user_finish": "-4880146474"
+                    "chat_id_user_finish": "-4880146474",
+                    "Vip": false
                 },
                 "Hunt": {
                     "expiration_date": "2026-06-18",
@@ -605,7 +625,8 @@
             "licenses": {
                 "Farm_bot": {
                     "expiration_date": "2025-12-22",
-                    "chat_id_user_finish": "-4880146474"
+                    "chat_id_user_finish": "-4880146474",
+                    "Vip": false
                 },
                 "Hunt": {
                     "expiration_date": "2026-08-19",
@@ -625,7 +646,8 @@
             "licenses": {
                 "Farm_bot": {
                     "expiration_date": "2026-12-22",
-                    "chat_id_user_finish": "-4880146474"
+                    "chat_id_user_finish": "-4880146474",
+                    "Vip": false
                 },
                 "Hunt": {
                     "expiration_date": "2026-04-22",
@@ -647,7 +669,8 @@
                     "expiration_date": "2027-08-29",
                     "chat_id_user_finish": "-4604876945",
                     "ls_chat_id_user_finish": "653304636",
-                    "ls_user_nickname": "DARKPOLLO pm"
+                    "ls_user_nickname": "DARKPOLLO pm",
+                    "Vip": false
                 },
                 "Universal": {
                     "expiration_date": "2027-08-29",
@@ -681,7 +704,8 @@
                     "expiration_date": "2029-06-14",
                     "chat_id_user_finish": "-4880146474",
                     "ls_chat_id_user_finish": "5247763781",
-                    "ls_user_nickname": "Artur7 pm"
+                    "ls_user_nickname": "Artur7 pm",
+                    "Vip": false
                 },
                 "Hunt": {
                     "expiration_date": "2029-06-14",
@@ -703,7 +727,8 @@
                     "expiration_date": "2028-09-20",
                     "chat_id_user_finish": "-4984347681",
                     "ls_chat_id_user_finish": "2024803961",
-                    "ls_user_nickname": "Pitbull pm"
+                    "ls_user_nickname": "Pitbull pm",
+                    "Vip": false
                 },
                 "Filler": {
                     "expiration_date": "2028-09-20",
@@ -757,7 +782,8 @@
                     "expiration_date": "2027-10-13",
                     "chat_id_user_finish": "-5490893761",
                     "ls_chat_id_user_finish": "769877055",
-                    "ls_user_nickname": "Fran pm"
+                    "ls_user_nickname": "Fran pm",
+                    "Vip": false
                 },
                 "Filler": {
                     "expiration_date": "2027-10-20",
@@ -791,7 +817,8 @@
                     "expiration_date": "2026-10-13",
                     "chat_id_user_finish": "-4836306484",
                     "ls_chat_id_user_finish": "941839785",
-                    "ls_user_nickname": "UwuNoGod pm"
+                    "ls_user_nickname": "UwuNoGod pm",
+                    "Vip": false
                 },
                 "Filler": {
                     "expiration_date": "2026-10-24",
@@ -825,7 +852,8 @@
                     "expiration_date": "2028-10-13",
                     "chat_id_user_finish": "-1002714061811",
                     "ls_chat_id_user_finish": "7859650725",
-                    "ls_user_nickname": "Paco pm"
+                    "ls_user_nickname": "Paco pm",
+                    "Vip": false
                 },
                 "Rally_party": {
                     "expiration_date": "2028-10-13",
@@ -863,7 +891,8 @@
                     "expiration_date": "2028-10-13",
                     "chat_id_user_finish": "-1002714061811",
                     "ls_chat_id_user_finish": "7859650725",
-                    "ls_user_nickname": "Paco pm"
+                    "ls_user_nickname": "Paco pm",
+                    "Vip": false
                 },
                 "Rally_party": {
                     "expiration_date": "2028-10-13",
@@ -901,7 +930,8 @@
                     "expiration_date": "2028-10-13",
                     "chat_id_user_finish": "-1002714061811",
                     "ls_chat_id_user_finish": "7859650725",
-                    "ls_user_nickname": "Paco pm"
+                    "ls_user_nickname": "Paco pm",
+                    "Vip": false
                 },
                 "Rally_party": {
                     "expiration_date": "2028-10-13",
@@ -939,7 +969,8 @@
                     "expiration_date": "2028-10-13",
                     "chat_id_user_finish": "-1002714061811",
                     "ls_chat_id_user_finish": "7859650725",
-                    "ls_user_nickname": "Paco pm"
+                    "ls_user_nickname": "Paco pm",
+                    "Vip": false
                 },
                 "Rally_party": {
                     "expiration_date": "2028-10-13",
@@ -977,7 +1008,8 @@
                     "expiration_date": "2026-10-13",
                     "chat_id_user_finish": "-1002714061811",
                     "ls_chat_id_user_finish": "7859650725",
-                    "ls_user_nickname": "Paco pm"
+                    "ls_user_nickname": "Paco pm",
+                    "Vip": false
                 },
                 "Rally_party": {
                     "expiration_date": "2027-10-13",
@@ -1013,7 +1045,8 @@
             "licenses": {
                 "Farm_bot": {
                     "expiration_date": "2030-10-13",
-                    "chat_id_user_finish": "-1002714061811"
+                    "chat_id_user_finish": "-1002714061811",
+                    "Vip": false
                 },
                 "Rally_party": {
                     "expiration_date": "2030-10-13",
@@ -1045,7 +1078,8 @@
             "licenses": {
                 "Farm_bot": {
                     "expiration_date": "2027-01-13",
-                    "chat_id_user_finish": "-4677941857"
+                    "chat_id_user_finish": "-4677941857",
+                    "Vip": false
                 },
                 "Trade": {
                     "expiration_date": "2027-04-28",
@@ -1061,7 +1095,8 @@
             "licenses": {
                 "Farm_bot": {
                     "expiration_date": "2025-11-05",
-                    "chat_id_user_finish": "-4521479218"
+                    "chat_id_user_finish": "-4521479218",
+                    "Vip": false
                 },
                 "Trade": {
                     "expiration_date": "2047-04-28",
@@ -1089,7 +1124,8 @@
             "licenses": {
                 "Farm_bot": {
                     "expiration_date": "2025-11-05",
-                    "chat_id_user_finish": "-4521479218"
+                    "chat_id_user_finish": "-4521479218",
+                    "Vip": false
                 },
                 "Universal": {
                     "expiration_date": "2025-04-20",
@@ -1105,7 +1141,8 @@
             "licenses": {
                 "Farm_bot": {
                     "expiration_date": "2026-10-02",
-                    "chat_id_user_finish": "-4521479218"
+                    "chat_id_user_finish": "-4521479218",
+                    "Vip": false
                 },
                 "Universal": {
                     "expiration_date": "2026-10-02",
@@ -1125,7 +1162,8 @@
             "licenses": {
                 "Farm_bot": {
                     "expiration_date": "2026-11-11",
-                    "chat_id_user_finish": "-4836306484"
+                    "chat_id_user_finish": "-4836306484",
+                    "Vip": false
                 },
                 "Rally_party": {
                     "expiration_date": "2026-11-11",
@@ -1163,7 +1201,8 @@
                     "expiration_date": "2027-12-25",
                     "chat_id_user_finish": "-5247524760",
                     "ls_chat_id_user_finish": "-5247524760",
-                    "ls_user_nickname": "Francisco pm"
+                    "ls_user_nickname": "Francisco pm",
+                    "Vip": false
                 },
                 "Filler": {
                     "expiration_date": "2027-12-25",
@@ -1203,7 +1242,8 @@
                 },
                 "Farm_bot": {
                     "expiration_date": "2027-12-26",
-                    "chat_id_user_finish": "-1002714061811"
+                    "chat_id_user_finish": "-1002714061811",
+                    "Vip": false
                 },
                 "Filler": {
                     "expiration_date": "2027-12-26",
@@ -1237,7 +1277,8 @@
                     "expiration_date": "2027-01-03",
                     "chat_id_user_finish": "-4836306484",
                     "ls_chat_id_user_finish": "5802145433",
-                    "ls_user_nickname": "Bitle pm"
+                    "ls_user_nickname": "Bitle pm",
+                    "Vip": false
                 },
                 "Diplo_bot": {
                     "expiration_date": "2027-01-03",
